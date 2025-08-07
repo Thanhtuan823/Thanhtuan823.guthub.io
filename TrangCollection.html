@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Collection</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="TrangCollection.css">
+  <script src="TrangCollection.js"></script>
+</head>
+<body>
+  <header class="header" id="main-header">
+    <img src="anh/VertiasLogo.png" width="200px" />
+  </header>
+  <nav id="main-nav">
+    <ul class="menu">
+      <li>
+        <a href="TrangSanPham.html">
+          <span class="text" style="font-style: italic;">Home</span>
+          <span class="logo-mini"><img src="anh/Logo.png"></span>
+        </a>
+      </li>
+      <li><a href="TrangCollection.html">COLLECTION</a></li>
+      <li><a href="Service.html">SERVICE</a></li>
+      <li><a href="Company.html">COMPANY</a></li>
+      <li><a ><span id="search-toggle"><i class="fa-solid fa-magnifying-glass"></i></span></a></li>
+      <li><a href="GioHang.html"><i class="fa-solid fa-heart"></i></a></li>
+    </ul>
+  </nav>
+  <div id="search-bar" class="hidden">
+  <input type="text" id="search-input" placeholder="Search" />
+  <button id="clear-search">✖</button>
+</div>
+  <main>
+    <video  autoplay muted loop >
+      <source src="anh/bn4.mp4" type="video/mp4">
+    </video>
+  <div class="intro-section">
+  <h3 class="intro-subtitle">THE COMPLICATIONS COLLECTION</h3>
+  <h2 class="intro-title">A supreme test of ingenuity</h2>
+  <p class="intro-description">
+    A 'complication' in watchmaking is anything a mechanical watch might do beyond telling the time and simple date.
+    Veritas Watch upholds a tradition in complications that are useful in everyday situations, such as Annual Calendars,
+    dual time zones and World Time displays. At Veritas Watch, we enjoy unrivalled expertise in our knowledge and
+    practice of this pinnacle of the watchmaker's art.
+  </p>
+<div class="product-grid">
+      <div class="product-card" onclick="viewDetails('7')">
+        <img src="anh/sp7.png" alt="Watch 5396R-011">
+        <p class="product-title">5822P-001</p>
+        <p class="product-ref">Rose Gold</p>
+    </div>
+     <div class="product-card" onclick="viewDetails('1')">
+        <img src="anh/sp1.png" alt="Watch 5328G-001">
+        <p class="product-title">5320G-011</p>
+        <p class="product-ref">Rose Gold</p>
+    </div>
+</div>
+<br><hr>
+<div class="product-grid">
+   <div class="product-card" onclick="viewDetails('6')">
+        <img src="anh/sp6.png" alt="Watch 5396G-017">
+        <p class="product-title">5738R-001</p>
+        <p class="product-ref">Platinum</p>
+    </div>
+     <div class="product-card" onclick="viewDetails('2')">
+        <img src="anh/sp2.png" alt="Watch 5212A-001">
+        <p class="product-title">5930P-001</p>
+        <p class="product-ref">White Gold</p>
+    </div>
+    <div class="product-card" onclick="viewDetails('8')">
+        <img src="anh/sp8.png" alt="Watch 5205G-013">
+        <p class="product-title">5712/1R-001</p>
+        <p class="product-ref">White Gold</p> 
+    </div>
+</div>
+<br><hr>
+<div class="product-grid">
+    <div class="product-card" onclick="viewDetails('3')">
+        <img src="anh/sp3.png" alt="Watch 5396G-017">
+        <p class="product-title">5738R-001</p>
+        <p class="product-ref">Platinum</p>
+    </div>
+   <div class="product-card" onclick="viewDetails('4')">
+        <img src="anh/sp4.png" alt="Watch 5396R-011">
+        <p class="product-title">5822P-001</p>
+        <p class="product-ref">Rose Gold</p>
+    </div>
+    <div class="product-card" onclick="viewDetails('5')">
+        <img src="anh/sp5.png" alt="Watch 5205G-013">
+        <p class="product-title">5712/1R-001</p>
+        <p class="product-ref">White Gold</p> 
+    </div>
+    <div class="product-card" onclick="viewDetails('2')">
+        <img src="anh/sp2.png" alt="Watch 5205G-013">
+        <p class="product-title">5712/1R-001</p>
+        <p class="product-ref">White Gold</p> 
+    </div>
+</div>
+</main>
+  <div class="footer">
+    <div class="footer-sections">
+      <div class="footer-section">
+        <h4>Collection</h4>
+        <ul>
+          <li><strong>All models</strong></li>
+          <li>New Models 2025</li>
+          <li><em>Grand Complications</em></li>
+          <li><em>Calatrava</em></li>
+          <li><em>Gondolo</em></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Company</h4>
+        <ul>
+          <li><strong>Savoir-Faire</strong></li>
+          <li>The Manufacture</li>
+        </ul>
+        <h4>Others</h4>
+        <ul>
+          <li>Wallpapers</li>
+          <li>Glossary</li>
+          <li>Cookie Settings</li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Retail</h4>
+        <ul>
+         <li>Veritas Watch Salons</li>
+          <li><strong>Authorized Retailers</strong></li>
+        </ul>
+        <h4>Services</h4>
+        <ul>
+          <li><strong>Owners</strong></li>
+          <li>Instructions</li>
+          <li>Service Centers</li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <ul>
+          <li><strong>Contact</strong></li>
+          <li>Careers</li>
+          <li>Press</li>
+        </ul>
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <hr>
+      <p>
+        [ <a href="#">LEGAL NOTICES</a> | <a href="#">PRIVACY NOTICE</a> ] - © 2025 Veritas Watches
+      </p>
+      <img src="anh/VertiasLogo.png" alt="Veritas Logo">
+    </div>
+  </div>
+  
+  <script src="CuonManHinh.js"></script>
+</body>
+</html>

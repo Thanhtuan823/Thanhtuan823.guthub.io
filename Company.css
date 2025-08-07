@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.hero {
+  background: url('anh/bncpn.jpg') no-repeat center center/cover;
+  width: auto;
+  height: 400px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero1{
+  background: url('anh/hinhmau2.jpg') no-repeat center center/cover;
+  width: auto;
+  height: 400px;
+  margin-top: -50px;
+  filter: brightness(80%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero2{
+  background: url('anh/hinhmau1.jpg') no-repeat center center/cover;
+  width: auto;
+  height: 400px;
+  margin-top: -50px;
+  filter: brightness(80%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero3{
+  background: url('anh/hinhmau3.jpeg') no-repeat center center/cover;
+  width: auto;
+  height: 400px;
+  margin-top: -50px;
+  filter: brightness(80%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  position: absolute; /* Để lớp văn bản nằm trên hình ảnh */
+  text-align: center;
+  color: white;
+}
+
+
+.overlay h3 {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #c6a97c;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.overlay h1 {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.intro {
+  text-align: center;
+  padding: 40px 20px 5px;
+  color: #a88b69;
+}
+
+.intro h1 {
+  margin: 0;
+  font-size: 1.5em;
+  font-weight: 400;
+  padding: 20px;
+}
+
+.intro hr {
+  border: none;
+  border-top: 1px solid #d3c4b9;
+  margin: 30px auto;
+  margin-top: -10px;
+  width: 90%;
+}
+
+.tradition {
+  position: relative;
+  text-align: center;
+  padding: 100px 20px 0px 0px ;
+  background-color: #fff;
+}
+
+.tradition h2 {
+  color: #a88b69;
+  font-weight: normal;
+  margin-top: -40px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.tradition p {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: justify;
+  line-height: 1.5;
+  letter-spacing: 0.5px;
+  color: #333;
+}
+.tradition span{
+  font-size: larger;
+  font-weight: bolder;
+}
+
+.complete-manufacture {
+  background-image: url('anh/hinhmau1.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  position: relative;
+  width: 100vw;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.complete-manufacture .overlay {
+  background: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  padding: 20px;
+  max-width: 800px;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6); 
+}
+
+.complete-manufacture h2 {
+  color: #cfa976;
+  font-weight: normal;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.complete-manufacture p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.long-term-strategy {
+  padding: 60px 20px 20px; /* giảm padding-bottom để không bị cách xa phần tiếp theo */
+  text-align: center;
+  background-color: #fff;
+  color: #333;
+}
+
+.long-term-strategy .content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.long-term-strategy h2 {
+  font-size: 1.5rem;
+  color: #a88b69;
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+
+.long-term-strategy p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.long-term-strategy img {
+  margin-top: 30px;
+  max-width: 100%;
+  height: auto;
+}
+hr{
+  border: none;
+  border-top: 1px solid #d3c4b9;
+  margin: 30px auto;
+  width: 60%;
+}
+.independence {
+  background-color: #fff;
+  padding: 20px 20px;
+  text-align: center;
+}
+
+.independence .content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.independence h2 {
+  font-size: 1.5rem;
+  font-weight: normal;
+  color: #b49e89;
+  margin-bottom: 20px;
+}
+
+.independence p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}

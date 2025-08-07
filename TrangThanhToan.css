@@ -1,0 +1,165 @@
+ *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    main {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      background: #f9f7f1;
+      color: #2f2f2f;
+      min-height: 100vh;
+      padding: 40px 20px;
+      text-align: left;
+      margin-left: 5px;
+    }
+
+    form#orderForm {
+      background: #ffffff;
+      padding: 40px;
+      max-width: 900px;
+      margin: 0 auto;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      border: 1px solid #e0d8c3;
+    }
+
+    /* Form Title */
+    form#orderForm h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: #8b6f47;
+      text-align: center;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Labels */
+    form#orderForm label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 8px;
+      color: #5e5e5e;
+      font-size: 1rem;
+    }
+
+    /* Input + Textarea */
+    form#orderForm input[type="text"],
+    form#orderForm input[type="tel"],
+    form#orderForm input[type="email"],
+    form#orderForm textarea {
+      width: 100%;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      border: 1px solid #d5cdbf;
+      border-radius: 12px;
+      background: #fdfcf9;
+      font-size: 1rem;
+      font-family: 'Segoe UI', sans-serif;
+      transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    form#orderForm input:focus,
+    form#orderForm textarea:focus {
+      border-color: #bfa774;
+      outline: none;
+      box-shadow: 0 0 6px rgba(191, 167, 116, 0.3);
+    }
+
+    form#orderForm textarea {
+      resize: vertical;
+      min-height: 80px;
+      max-height: 140px;
+    }
+
+    /* Radio Buttons */
+    .payment-method {
+      margin-bottom: 30px;
+    }
+
+    .payment-method label {
+      font-weight: 700;
+      color: #8b6f47;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .payment-options {
+      display: flex;
+      gap: 20px;
+    }
+
+    .payment-options label {
+      font-weight: 500;
+      color: #444;
+      display: flex;
+      align-items: center;
+      font-size: 0.95rem;
+    }
+
+    .payment-options input[type="radio"] {
+      accent-color: #bfa774;
+      margin-right: 8px;
+    }
+
+    /* Submit Button */
+    form#orderForm button {
+      background-color: #8b6f47;
+      color: white;
+      border: none;
+      padding: 16px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border-radius: 14px;
+      width: 100%;
+      cursor: pointer;
+      box-shadow: 0 6px 14px rgba(139, 111, 71, 0.4);
+      transition: background-color 0.3s, box-shadow 0.3s;
+    }
+
+    form#orderForm button:hover {
+      background-color: #bfa774;
+      box-shadow: 0 8px 18px rgba(191, 167, 116, 0.5);
+    }
+
+    /* Back Button */
+    .back-button {
+      margin-left: 160px;
+      border: none;
+      cursor: pointer;
+      font-size: 2rem;
+      background: #f9f7f1;
+      color: #8b6f47;
+      margin-bottom: 20px;
+      align-items: center;
+      transition: transform 0.3s;
+    }
+
+    .back-button:hover {
+      transform: translateY(-4px);
+      background: #f9f7f1;
+    }
+
+    /* Success message */
+    .successMessage {
+      text-align: center;
+      color: #4a7f5f;
+      margin-top: 20px;
+      font-weight: 600;
+    }
+
+    /* Responsive */
+    @media screen and (max-width: 600px) {
+      main {
+        padding: 20px;
+      }
+
+      form#orderForm {
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      form#orderForm h2 {
+        font-size: 1.5rem;
+      }
+    }

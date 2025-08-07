@@ -1,0 +1,85 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    main {
+      background: #fdfcfa;
+      color: #333;
+      padding: 30px;
+    }
+
+    .cart-container {
+      background: #fff;
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      text-align: center; 
+    }
+
+    .cart-container h2 {
+      margin-bottom: 25px;
+      font-size: 28px;
+      color: #7c6132;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+
+    thead tr {
+      background: linear-gradient(to right, #947b58, #d6bb6f);
+      color: white;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    thead th {
+      padding: 12px 10px;
+    }
+
+    tbody td {
+      text-align: center;
+      padding: 14px 12px;
+      border-bottom: 1px solid #eee;
+      font-size: 15px;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .btn {
+      background-color: #947b58;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-left: 10px;
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background-color: #7c6132;
+    }
+
+    .remove-btn {
+      background-color: #c0392b;
+    }
+
+    .remove-btn:hover {
+      background-color: #a93226;
+    }
